@@ -59,4 +59,3 @@ Rejoice Chivasa
 
 Data Scientist
 
-GitHub: https://github.com/chivasatn
